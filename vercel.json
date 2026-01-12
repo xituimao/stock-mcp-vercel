@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python",
+      "config": {
+        "maxLambdaSize": "50mb"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "api/index.py"
+    }
+  ],
+  "env": {
+    "MCP_TRANSPORT": "streamable-http",
+    "REDIS_HOST": "",
+    "REDIS_PORT": "6379",
+    "REDIS_DB": "0",
+    "REDIS_PASSWORD": "",
+    "TUSHARE_ENABLED": "False",
+    "FINNHUB_ENABLED": "False",
+    "BAOSTOCK_ENABLED": "True",
+    "PROXY_ENABLED": "False"
+  }
+}

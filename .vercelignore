@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation and examples
+docs/
+scripts/
+*.md
+!README.md
+
+# Git
+.git/
+.gitignore
+
+# Environment files (will be set via Vercel dashboard)
+.env
+.env.example
+
+# Test files
+tests/
+test_*.py
+*_test.py
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Shell scripts
+*.sh
