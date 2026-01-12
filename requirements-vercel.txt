@@ -1,0 +1,51 @@
+# Core dependencies for Vercel deployment
+# Optimized to stay under 250MB limit
+
+# FastAPI and server
+fastapi==0.121.3
+uvicorn==0.38.0
+starlette==0.50.0
+pydantic==2.12.4
+pydantic-settings==2.12.0
+pydantic_core==2.41.5
+
+# MCP protocol
+mcp==1.23.1
+fastmcp==2.13.1
+
+# Async and HTTP
+aiohttp==3.13.2
+httpx==0.28.1
+httpx-sse==0.4.3
+anyio==4.12.0
+
+# Data sources (lightweight only)
+akshare==1.17.87
+yfinance==1.0
+ccxt==4.5.20
+
+# Redis (optional)
+redis==7.1.0
+aiocache==0.12.3
+
+# Dependency injection
+dependency-injector==4.48.2
+
+# Utilities
+python-dotenv==1.2.1
+requests==2.32.5
+beautifulsoup4==4.14.2
+pandas==2.3.3
+numpy==2.3.5
+
+# JSON and serialization
+orjson==3.11.4
+jsonschema==4.25.1
+
+# Logging
+structlog==25.5.0
+
+# Other essentials
+python-dateutil==2.9.0.post0
+pytz==2025.2
+typing_extensions==4.15.0
